@@ -761,3 +761,8 @@ Recommended next system:
 **Content Production & Publishing Playbook**
 
 It should define exactly how Facebook posts, Instagram posts/Reels/Stories, and TikTok videos move from idea -> script/copy -> asset -> review -> scheduled -> published -> engagement capture -> learning, while remaining in build mode until activation is approved.
+
+
+## Social prospect engagement continuity
+
+For owner-directed social engagement, use the Social prospect engagement continuity procedure in `MARKETING_LEARNING_RELATIONSHIP_CAPTURE_SYSTEM.md`. Retrieve the existing Relationship timeline before composing a new comment or DM; preserve exact drafts, confirmed actions, replies and next review in CRM Quick Capture. The trigger is `Koinonia prospect engagement`. This does not bypass contact permission, suppression or activation gates. Do not store named prospect histories in this public repository.
